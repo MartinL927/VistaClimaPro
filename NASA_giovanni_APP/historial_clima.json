@@ -1,0 +1,290 @@
+[
+  {
+    "latitud": 20.9670759,
+    "longitud": -89.6237402,
+    "temperatura": -999.0,
+    "velocidad_viento": -999.0,
+    "precipitacion": -999.0,
+    "fecha_consulta": "2025-10-05 02:44:12"
+  },
+  {
+    "latitud": 20.9670759,
+    "longitud": -89.6237402,
+    "temperatura": -999.0,
+    "velocidad_viento": -999.0,
+    "precipitacion": -999.0,
+    "fecha_consulta": "2025-10-05 03:03:19"
+  },
+  {
+    "latitud": 20.97,
+    "longitud": -89.62,
+    "temperatura": -999.0,
+    "velocidad_viento": -999.0,
+    "precipitacion": -999.0,
+    "fecha_consulta": "20251004"
+  },
+  {
+    "latitud": 20.97,
+    "longitud": -89.62,
+    "temperatura": -999.0,
+    "velocidad_viento": -999.0,
+    "precipitacion": -999.0,
+    "fecha_consulta": "20251004"
+  },
+  {
+    "latitud": 20.97,
+    "longitud": -89.62,
+    "temperatura": -999.0,
+    "velocidad_viento": -999.0,
+    "precipitacion": -999.0,
+    "fecha_consulta": "20251004"
+  },
+  {
+    "latitud": 20.97,
+    "longitud": -89.62,
+    "temperatura": 27.98,
+    "velocidad_viento": 1.12,
+    "precipitacion": 4.8,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 20.97,
+    "longitud": -89.62,
+    "temperatura": 27.98,
+    "velocidad_viento": 1.12,
+    "precipitacion": 4.8,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 20.97,
+    "longitud": -89.62,
+    "temperatura": 27.98,
+    "velocidad_viento": 1.12,
+    "precipitacion": 4.8,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 20.97,
+    "longitud": -89.62,
+    "temperatura": 27.98,
+    "velocidad_viento": 1.12,
+    "precipitacion": 4.8,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 41.59,
+    "longitud": -4.19,
+    "temperatura": 18.0,
+    "velocidad_viento": 1.74,
+    "precipitacion": 0.0,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 46.6,
+    "longitud": 1.89,
+    "temperatura": 12.36,
+    "velocidad_viento": 2.71,
+    "precipitacion": 0.0,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 20.97,
+    "longitud": -89.62,
+    "temperatura": 27.98,
+    "velocidad_viento": 1.12,
+    "precipitacion": 4.8,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 20.97,
+    "longitud": -89.62,
+    "temperatura": 27.98,
+    "velocidad_viento": 1.12,
+    "precipitacion": 4.8,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 20.97,
+    "longitud": -89.62,
+    "temperatura": 27.98,
+    "velocidad_viento": 1.12,
+    "precipitacion": 4.8,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 20.97,
+    "longitud": -89.62,
+    "temperatura": 27.98,
+    "velocidad_viento": 1.12,
+    "precipitacion": 4.8,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 41.65,
+    "longitud": -0.88,
+    "temperatura": 18.67,
+    "velocidad_viento": 1.98,
+    "precipitacion": 0.0,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 41.38,
+    "longitud": 2.18,
+    "temperatura": 18.68,
+    "velocidad_viento": 2.31,
+    "precipitacion": 2.05,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": -28.82,
+    "longitud": 24.99,
+    "temperatura": 20.94,
+    "velocidad_viento": 4.69,
+    "precipitacion": 0.0,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 20.97,
+    "longitud": -89.62,
+    "temperatura": 27.98,
+    "velocidad_viento": 1.12,
+    "precipitacion": 4.8,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 20.97,
+    "longitud": -89.62,
+    "temperatura": 27.98,
+    "velocidad_viento": 1.12,
+    "precipitacion": 4.8,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 41.38,
+    "longitud": 2.18,
+    "temperatura": 18.68,
+    "velocidad_viento": 2.31,
+    "precipitacion": 2.05,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 40.42,
+    "longitud": -3.7,
+    "temperatura": 19.91,
+    "velocidad_viento": 1.69,
+    "precipitacion": 0.0,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 40.42,
+    "longitud": -3.7,
+    "temperatura": 19.91,
+    "velocidad_viento": 1.69,
+    "precipitacion": 0.0,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 46.6,
+    "longitud": 1.89,
+    "temperatura": 12.36,
+    "velocidad_viento": 2.71,
+    "precipitacion": 0.0,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 46.6,
+    "longitud": 1.89,
+    "temperatura": 12.36,
+    "velocidad_viento": 2.71,
+    "precipitacion": 0.0,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 45.49,
+    "longitud": 15.55,
+    "temperatura": 9.06,
+    "velocidad_viento": 3.39,
+    "precipitacion": 0.32,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 45.49,
+    "longitud": 15.55,
+    "temperatura": 9.06,
+    "velocidad_viento": 3.39,
+    "precipitacion": 0.32,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 38.92,
+    "longitud": -6.34,
+    "temperatura": 24.62,
+    "velocidad_viento": 1.61,
+    "precipitacion": 0.0,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 20.97,
+    "longitud": -89.62,
+    "temperatura": 27.98,
+    "velocidad_viento": 1.12,
+    "precipitacion": 4.8,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 21.15,
+    "longitud": -86.84,
+    "temperatura": 28.84,
+    "velocidad_viento": 1.67,
+    "precipitacion": 2.84,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 38.92,
+    "longitud": -6.34,
+    "temperatura": 24.62,
+    "velocidad_viento": 1.61,
+    "precipitacion": 0.0,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 20.49,
+    "longitud": -89.19,
+    "temperatura": 27.38,
+    "velocidad_viento": 0.65,
+    "precipitacion": 7.05,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 38.92,
+    "longitud": -6.34,
+    "temperatura": 24.62,
+    "velocidad_viento": 1.61,
+    "precipitacion": 0.0,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 38.92,
+    "longitud": -6.34,
+    "temperatura": 24.62,
+    "velocidad_viento": 1.61,
+    "precipitacion": 0.0,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 20.97,
+    "longitud": -89.62,
+    "temperatura": 27.98,
+    "velocidad_viento": 1.12,
+    "precipitacion": 4.8,
+    "fecha_consulta": "20251002"
+  },
+  {
+    "latitud": 20.52,
+    "longitud": -100.83,
+    "temperatura": 15.15,
+    "velocidad_viento": 3.06,
+    "precipitacion": 0.18,
+    "fecha_consulta": "20251002"
+  }
+]
